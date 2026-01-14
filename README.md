@@ -20,7 +20,7 @@ It aggregates data from public sources (news, government portals, etc.), applies
 ```
 OpenDiligence--Negative-News-and-Compliance-Checker/
 │
-├── backend/ # Node.js/Express backend (APIs, scraping, AI filters)
+├── backend/ # Node.js/Python backend (APIs, scraping, AI filters)
 ├── frontend/ # React-based frontend UI
 ├── node_modules/ # Dependencies (should be ignored in production)
 ├── package.json # Project dependencies
