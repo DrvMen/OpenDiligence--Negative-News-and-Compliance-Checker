@@ -34,7 +34,7 @@ OpenDiligence--Negative-News-and-Compliance-Checker/
 ## 🛠️ Tech Stack
 
 - **Frontend:** React, TailwindCSS 
-- **Backend:** Node.js, Express.js
+- **Backend:** Python
 - **Database:** MongoDB (planned integration)
 - **Scraping:** Playwright / BeautifulSoup (Python integration possible)
 - **AI/NLP:** Transformers for text classification & risk tagging
